@@ -1,0 +1,88 @@
+---
+title: "M06-Reflection Essay-Advanced Data Wrangling"
+author: "Your Name"
+date: "`r format(Sys.time(), '%B %d, %Y')`"
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    toc-expand: 2
+    number-sections: false
+    code-link: true
+    code-fold: true
+    code-tools: true
+    code-overflow: wrap
+    embed-resources: true
+    theme: cosmo
+editor: visual
+execute:
+  freeze: auto
+---
+
+# Reflection on Advanced Data Wrangling in R
+
+## 1. Tidyverse Tricks Learned in Step 1
+
+**Summarize what you learned about Tidyverse tricks presented in Step 1 by focusing on the new things you learned that were not dealt with in M05.**
+
+In Step 1, I learned a lot of useful Tidyverse tricks that make data analysis faster and more clean. One thing I learned was how the `count()` function can do more than just count rows. It can sort results, weight counts using another variable, and rename the output column. I also saw that new variables can be created inside functions like `count()` or `group_by()` without using a `mutate()` step. Also the `add_count()`, which let's me add the count of a group to the original dataset without messing up the data.
+
+I also learned some cool techniques for visualization and cleaning data. For example, the `fct_lump()` function combines categories into an other group so charts are easy to read. Robinson also showed how using logarithmic scales in plots can make patterns easy to see when the data has a wide range. Also, things like `crossing()`, `separate()`, and `extract()` help clean data by generating combinations or splitting information into multiple columns.
+
+::: callout-tip
+One thing I saw from this step is that many small Tidyverse tricks can improve efficiency. Instead of doing a lot of lines of code, these functions let data to be clean and visualize data better.
+:::
+
+## 2. David Robinson's Impromptu Screencast Performance in Step 2
+
+**What do you think about David Robinson's impromptu screencast performance in Step 2? How much were you able to understand?**
+
+I found the David Robinson’s helpful because it shows how a real data scientist does a problem step by step. Instead of showing a perfect script, he analyzes a dataset he has never done before and thinks out loud while cleaning the data, fixing errors, and creating visualizations. I saw him do issues like country codes, changing dataset with `pivot_longer()`, and fixing problems with packages helped me understand that mistakes are part of the process. I was able to follow many parts of the workflow, especially the data cleaning and visualization steps, but some of the more advanced techniques were too hard to understand at first.
+
+## 3. Initial Data Cleaning vs. Further Cleaning in Step 3
+
+**In Step 3, you saw two videos, one showing initial data cleaning and the other showing further cleaning. Describe the two processes. What are the big differences between the two? How do the differences result in the differences in final sample size?**
+
+During the further cleaning stage, the professor showed that even after the initial screening, the dataset can still have messy or inconsistent data. Some survey questions are written in reverse, so the responses need to be reversed so that all items can have the same direction on the scale. The data also needs to be recoded when numbers were assigned incorrectly or when variables need to be fixed so averages and other calculations are meaningful.
+
+The professor also checks the dataset for issues like duplicate IDs, incorrect coding, or variables that were accidentally changed when the survey was edited. For example, he saw that one ID appeared twice and saw it was actually two different participants. He also verified consent responses and recoded some variables using functions in R to make sure the values matched the scale. From all these cleaning steps, it helps make the dataset accurate and reliable before doing the final analysis.
+
+## 4. Impression of RevealJS Presentation from Step 4
+
+**In Step 4, you learned how to create a RevealJS presentation. What's your impression of the RevealJS presentation? Describe its capabilities as you learned from the video. What are its strengths and weaknesses compared with PPT?**
+
+RevealJS, when used with Quarto, is a nice tool for creating interactive and dynamic presentations. It let's people do live code, show parts of code step-by-step, and automatically update numbers or results if the data changes. It also has presentation features like slide zoom, overview mode for navigating slides, and tools that let the presenter control what the audience sees in real time. Another advantage is that the presentation design can be changed using themes and style variables.
+
+Compared to PowerPoint, RevealJS has some pros but also a few cons. It works very well for presentations that involve data, coding, or web publishing because everything is connected to the code and can update automatically. However, it is harder to learn because people need to understand things like YAML, Markdown, and CSS instead of drag-and-drop. So Reveal.js can be more flexible and powerful than PowerPoint, but it takes more time to learn and set up.
+
+## 5. RevealJS Presentation You Created in Step 5
+
+**In Step 5, you were asked to create a RevealJS presentation. Provide a link to the presentation you published on the web. Briefly describe what the presentation is about. What did you learn about the RevealJS presentation from the experience?**
+
+Presentation link: <file:///Users/alexalonso/Documents/Course/M06/reveal_presentation.html#/title-slide>
+
+For Step 5, I created my first RevealJS presentation using Quarto. The slides describe my plan for a portfolio website, It has pages like a home page, marketing projects, a dashboard, and a presentation page. While building the slides, I messed around with features like incremental lists, columns, slide transitions, and speaker notes. This helped me see how RevealJS presentations are like using Markdown and YAML.
+
+Making the presentation I can see how Quarto can be used not only for reports but also for interactive presentations. Compared to normal slides, it feels more flexible because everything is controlled by code. It does take some time to learn, it is good for creating clean presentations, especially for data projects.
+
+## 6. Advanced Wrangling Concepts from Step 6
+
+**My advanced wrangling lecture in Step 6 introduced new concepts not covered in M05, such as joining relational databases. Pick three of them, describe when to use them, and give one coding example along with an output for each function. To clarify, you are expected to do literate programming by weaving your narratives with the code.**
+
+## 7. What I Liked Most About Data Wrangling
+
+**Data wrangling is like laying a foundation or basement for a building, while visualization is building a structure above the basement. Working in a basement is not a glamorous job at all. No one notices it; people will see what they can see above the ground and judge it, but without the hard work you did in the basement, the building will never stand well. Besides, wrangling is hard. You learned dplyr and tidyr in this module, but there is still more to learn in M07 and M08. What did you like the most about working with the tools you learned in this module? Elaborate on your point.**
+
+What I liked the most from this module was how the tidyverse packages like dplyr and tidyr help organize confusing data in a clear way. At first, the data can look confusing and difficult to work with, but using these things, it makes it easier to filter, group, and change the data so it becomes more meaningful. I also liked how the commands are readable and put in a logical order. I also like the RevealJS presentation. I found it very interesting and useful and plan on using it when I have to create presenations using data.
+
+## 8. Challenges in Mastering Wrangling Tools
+
+**What seems to be the challenge, if any, for you when you try to master the wrangling tools? How may you be able to overcome the challenge? Let me share a little bit about my learning journey. The first time I saw David Robinson's performance, I was so impressed that I paused the video and typed his code. It took all day to type the code. That experience was very helpful, but I realized that I could shorten my learning curve by focusing on the basics. I couldn't understand a lot of the tools he was using. So, I tried to study those packages in Tidyverse and watch his video once in a while to check how much I improved. I found this method very effective. Thus, I believe that you will be ready to absorb online resources like YouTube much more effectively once you finish this program. Hope this experience helps you.**
+
+One problem for me when trying to master data wrangling tools is remembering all the different functions and understanding when to use them. Sometimes it takes time to understand how each command changes the dataset. To fix this, I think the best way is to practice more and follow examples from the videos. Typing the code myself and using it with different datasets helps me understand what each function does. Over time, with more practice and repetition, I will start to feel more familiar with it and will become easy to use.
+
+## 9. Publishing the Report to a Web Page
+
+**Publish this report to a web page, preferably on GitHub Pages, and add the URL to your qmd file so that your HTML file will have the link to the website.**
+
+Published report URL: \[Paste your GitHub Pages link here\]

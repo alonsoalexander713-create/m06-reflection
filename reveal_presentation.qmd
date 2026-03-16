@@ -1,0 +1,75 @@
+---
+title: "My RevealJS Presentation"
+author: "Alexander Alonso"
+format:
+  revealjs:
+    theme: serif
+    slide-number: true
+    embed-resources: true
+---
+
+
+# My Portfolio Website Plan
+
+## What My Website Will Include
+
+- Home page
+- Marketing projects
+- Dashboard
+- RevealJS presentation
+- Google Analytics page
+
+::: notes
+This slide introduces the main pages I want to include in my portfolio website.
+:::
+
+---
+
+## Why I Want This Website
+
+- Show my skills
+- Share my projects
+- Present data 
+- Build a professional online portfolio
+
+::: notes
+This slide explains the purpose of the website and why it matters for my portfolio.
+:::
+
+---
+
+## Pages and Purpose
+
+::: columns
+::: {.column width="50%"}
+### Main Pages
+
+- Home
+- Projects
+- Dashboard
+- Contact
+:::
+
+::: {.column width="50%"}
+### Purpose
+
+- Introduce myself
+- Show past work
+- Display visualizations
+- Help people contact me
+:::
+:::
+
+::: notes
+This slide uses columns to organize the website pages and their purpose side by side.
+:::
+
+---
+
+## My Main Goal
+
+> My goal is to create a clean and professional website that shows my work, skills, and data projects.
+
+---
+
+## Thank You
